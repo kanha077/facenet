@@ -1,0 +1,8 @@
+streamlit
+opencv-python
+keras-facenet
+tensorflow
+numpy
+pandas
+scikit-learn
+Pillow
